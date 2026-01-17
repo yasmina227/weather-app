@@ -1,0 +1,123 @@
+*{
+padding: 0;
+margin: 0;
+}
+.container{
+    min-width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    background-image: url(../images/videoframe_11425.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+    min-width: 30%;
+    min-height: 50vh;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px 1px rgb(94, 94, 94);
+}
+.result{
+    min-width: 50%;
+    margin-bottom: 20px;
+}
+.weather-tit{
+    margin: 50px 0 50px 0;
+    
+}
+#address{
+    outline: none;
+    padding: 8px;
+    border-radius: 5px;
+    border:1px solid #D0E7DF;
+    margin-bottom: 10px;
+}
+.input-btn{
+    padding: 8px;
+    border-radius:5px ;
+    background-color: #D0E7DF;
+    border: none;
+}
+.input-btn:hover{
+    cursor: pointer;
+    background-color: #afc0ba;
+}
+#address:focus{
+    background-color: #D0E7DF;
+    border: 1px solid black;
+}
+.output{
+    padding: 5px 20px 5px 20px;
+    border-radius: 5px;
+    border: 1px dotted #afc0ba;
+    margin-bottom: 10px;
+}
+.output:hover{
+   
+    transform: translatex(-10px);
+    background-color: rgba(0,0,0,.3);
+}
+/* ==================================================================== */
+.container.clear{
+    background: linear-gradient(to top,#95fffd,#00cff8,#fceabb);
+}
+.container.cloudy{
+    background: linear-gradient(to top,#bdc3c7,#2c3e50);
+    
+}
+.container.partly-cloudy{
+    background: linear-gradient(to top,#d7d2cc,#304352);
+    
+
+}
+.container.rain{
+    background: linear-gradient(to top,#232526,#414345);
+
+}
+
+/* .container.partly-cloudy::before,.container.cloudy::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    animation:clouds 10s linear infinite;
+    opacity:.3;
+    background: url(../images/clouds.png);
+    background-repeat: repeat-x;
+    z-index: 0;
+    
+}
+@keyframes  clouds {
+    
+    from{background-position: 0 0;}
+    to{background-position: 100% 0;}
+} */
+ /* ============================================================================= */
+ @media(max-width:480px){
+    .main{
+        width:97%;
+        font-size: 14px;
+    }
+   
+ }
+ @media(max-width:768px){
+    .main{
+        width: 90%;
+    }
+    .result{
+        width: 70%;
+    }
+    .address{
+        width: 70%;
+    }
+ }
+ /* @media(max-width:1024px){
+    .main{
+        width:60%;
+    }
+ } */

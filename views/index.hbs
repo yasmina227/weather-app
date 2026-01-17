@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" type="image/png" href="/images/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <title>My Weather</title>
+</head>
+<body>
+   <div class="container">
+    <div class="main">
+        
+           
+            <h1 class="weather-tit">  Weather Now <i class="fas fa-cloud-sun " style="color: #D0E7DF;" ></i></h1>
+        
+        
+        <form id="taskForm">
+            
+            <input type="text" id="address" name="address" >
+            <button type="submit" class="input-btn"><i class="fas fa-search"></i></button>
+        </form>
+        
+         <div class="result">
+            <div class="country">  </div>
+            <div class="longitude">   </div>
+            <div class="latitude">   </div>
+            <div class="temperature">   </div>
+            <div class="weather">   </p>
+            <div class="error"></div>
+         </div>
+        
+    </div>
+   </div>
+   <script src="/js/script.js"></script>
+</body>
+</html>
